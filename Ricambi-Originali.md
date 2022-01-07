@@ -32,3 +32,18 @@ Ventola 30x30x10 (hotend)
 <img src="https://ae01.alicdn.com/kf/H66e54d25e2354178adc3e316269b58f7D/Volare-Orso-Ghost4-Chiuso-3D-Parti-Della-Stampante-GT2-Cintura-2GT-di-Larghezza-2-millimetri-Passo.jpg_Q90.jpg_.webp" width="150">
 Cinghie
 </a><br>
+
+<a href="https://it.aliexpress.com/item/4001315782161.html?spm=a2g0o.store_pc_groupList.8148356.37.4c231f6bxwKsvB">
+<img src="https://ae01.alicdn.com/kf/Hb70c73b6fc3849b195e4e508c2d1cd6bT/Volare-Orso-3D-Stampante-Y-Z-finecorsa-2pcs-per-Ghost5.jpg_Q90.jpg_.webp" width="150">
+EndStop 2pc, (Assi Y e Z)
+</a><br>
+
+<a href="https://it.aliexpress.com/item/32836953930.html?spm=a2g0o.store_pc_groupList.8148356.39.4c231f6bAqx6bZ">
+<img src="https://ae01.alicdn.com/kf/HTB12rbQriMnBKNjSZFoq6zOSFXaB/10PCS-Pneumatico-Connettore-PC4-G1-8-1-75-millimetri-PTFE-Tubo-Attacco-Rapido-ingresso-di-Alimentazione.jpg_Q90.jpg_.webp" width="150">
+Connettore Pneumatico 10pcs (non ha senso prenderli qua)
+</a><br>
+
+<a href="https://it.aliexpress.com/item/4000163271247.html?spm=a2g0o.store_pc_groupList.8148356.23.4c231f6b5jiYtD">
+<img src="https://ae01.alicdn.com/kf/H2d0a32d391854519955e963087367e1cL/Volare-Orso-3D-Platform-Stampante-Riscaldata-Costruire-Superficie-Lastra-di-Vetro-275x220x5-5mm-Caldo-Letto-Compatibile.png_.webp" width="150">
+Piatto originale completo
+</a><br>
