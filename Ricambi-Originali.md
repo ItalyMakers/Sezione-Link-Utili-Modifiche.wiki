@@ -1,0 +1,34 @@
+
+* [Link Store ufficiale](https://flyingbear3dmanufacturer.it.aliexpress.com/store/2218051?spm=a2g0o.productlist.0.0.21ec115bR404Vb)
+* [Link pagina ricambi](https://flyingbear3dmanufacturer.it.aliexpress.com/store/group/Ghost-Parts/2218051_516341550.html?spm=a2g0o.store_pc_home.pcShopHead_6267075.1_1)
+
+## Link dettagliati dei ricambi:
+
+<a href="https://it.aliexpress.com/item/4000163578902.html?spm=a2g0o.store_pc_groupList.8148356.1.4c231f6bMiAVsv"> <img src="https://ae01.alicdn.com/kf/H9241f7eaf35a45469e09e89c87dd50a86/Volare-Orso-3D-Stampante-4pcs-Liner-cuscinetto-LM8LUU-8-15-45-per-ghost4-4s-5.jpg_Q90.jpg_.webp" width="150">
+Cuscinetti lineari, 4pz
+</a><br>
+
+<a href="https://it.aliexpress.com/item/4001320322778.html?spm=a2g0o.store_pc_groupList.8148356.5.4c231f6bS88INo">
+<img src="https://ae01.alicdn.com/kf/Hba12ab6a78ad497a8927d9391d6d7ac9g/Volare-Orso-3d-parti-della-stampante-LMK12LUU-2pcs-Pi-Rotondo-Tipo-Flangiato-Boccola-Lineare-Cuscinetto-per.jpg_Q90.jpg_.webp" width="150">
+Cuscinetti flangiati 2px (barre lisce asse Z)
+</a><br>
+
+<a href="https://it.aliexpress.com/item/1005001265345750.html?spm=a2g0o.store_pc_groupList.8148356.3.4c231f6byeIJxL">
+<img src="https://ae01.alicdn.com/kf/He7de06e1ac244efdadca82846c651f7fd/Volare-Orso-3D-Stampante-di-Alta-Qualit-60x60x10-cuscinetto-a-sfere-ventilatore-per-Fantasma-4-4s.jpg_Q90.jpg_.webp" width="150">
+Ventola 60x60x10 (scheda madre)
+</a><br>
+
+<a href="https://it.aliexpress.com/item/1005001596552665.html?spm=a2g0o.store_pc_groupList.8148356.41.4c231f6bmODsOg">
+<img src="https://ae01.alicdn.com/kf/Hf9326c2037ee4b63a7ca8a17edcd04f5C/Volare-Orso-Pinter-Parti-5010-Del-Tubo-Del-Ventilatore-Ventola-Di-Raffreddamento-per-Ghost-5.jpg_Q90.jpg_.webp" width="150">
+Ventola 5010 (raffreddamento materiale stampato)
+</a><br>
+
+<a href="https://it.aliexpress.com/item/1005001596601511.html?spm=a2g0o.store_pc_groupList.8148356.47.4c231f6bjGnoZG">
+<img src="https://ae01.alicdn.com/kf/H51b3fbb9574a44efad34be7d01efeae8U/Volare-Orso-3D-Stampante-di-Alta-Qualit-30x30x10-fan-per-Ghost-3-4-Tornado-2-2pro.jpg_Q90.jpg_.webp" width="150">
+Ventola 30x30x10 (hotend)
+</a><br>
+
+<a href="https://it.aliexpress.com/item/4000163433174.html?spm=a2g0o.store_pc_groupList.8148356.35.4c231f6bCgrarl">
+<img src="https://ae01.alicdn.com/kf/H66e54d25e2354178adc3e316269b58f7D/Volare-Orso-Ghost4-Chiuso-3D-Parti-Della-Stampante-GT2-Cintura-2GT-di-Larghezza-2-millimetri-Passo.jpg_Q90.jpg_.webp" width="150">
+Cinghie
+</a><br>
