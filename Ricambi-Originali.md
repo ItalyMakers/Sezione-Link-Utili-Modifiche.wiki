@@ -63,4 +63,11 @@ Sensore Filamento
 Ugelli
 </a><br>
 
+<a href="https://it.aliexpress.com/item/32913766415.html?spm=a2g0o.store_pc_groupList.8148356.43.4c231f6bwbB3BA">
+<img src="https://ae01.alicdn.com/kf/HTB13K2sKeySBuNjy1zdq6xPxFXaI/Flyingbear-Display-da-5-5-pollici-versione-03-per-stampante-3d-Shine-DLP-LCD.jpg" width="150">
+LCD
+</a><br>
+
+
+
 
