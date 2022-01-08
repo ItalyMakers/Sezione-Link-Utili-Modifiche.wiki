@@ -83,6 +83,8 @@ Calza Silicone
 Hot End (con calza e gola, senza dissipatore)
 </a><br>
 
-
-
+<a href="https://it.aliexpress.com/item/1005001405511170.html?spm=a2g0o.store_pc_groupList.8148356.33.4c231f6bfpxwxm">
+<img src="https://ae01.alicdn.com/kf/H429c8b250e1946a4a5b6b6d0a095f61aH/Volare-Orso-Pinter-Parti-Aggiornato-Straight-tipo-V5-J-testa-per-Ghost-4-4s-5.jpg" width="150">
+Hot End (completo di calz, gola, dissipatore e connettore pneumatico)
+</a><br>
 
