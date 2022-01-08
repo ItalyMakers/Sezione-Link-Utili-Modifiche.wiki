@@ -68,6 +68,21 @@ Ugelli
 LCD
 </a><br>
 
+<a href="https://it.aliexpress.com/item/1005001935041196.html?spm=a2g0o.store_pc_groupList.8148356.7.4c231f6b8kaBpQ">
+<img src="https://ae01.alicdn.com/kf/HTB1TMcMc6fguuRjy1zeq6z0KFXal/Gola-Flyingbear-con-tubo-in-PTFE-senza-tubo-1-75mm-per-stampante-3D-fantasma-P905-P905X.jpg" width="150">
+Gola
+</a><br>
+
+<a href="https://it.aliexpress.com/item/4000239494358.html?spm=a2g0o.store_pc_groupList.8148356.25.4c231f6bIXCzq9">
+<img src="https://ae01.alicdn.com/kf/Had5e23a598f846bba229832eb4832bb1e/Calzini-E-Calzettoni-Block-Heater-Isolamento-In-Silicone-della-copertura-Del-Silicone-del-Silicone-manica-Hot.jpg" width="150">
+Calza Silicone
+</a><br>
+
+<a href="https://it.aliexpress.com/item/32961110702.html?spm=a2g0o.store_pc_groupList.8148356.17.4c231f6bzRciUz">
+<img src="https://ae01.alicdn.com/kf/Hacb201654045438da7026b9b4cc3f0e4D/Flying-Bear-Pinter-Parts-aggiornato-tipo-dritto-V5-j-head-per-Ghost-4-4s-5.jpg" width="150">
+Hot End (con calza e gola, senza dissipatore)
+</a><br>
+
 
 
 
