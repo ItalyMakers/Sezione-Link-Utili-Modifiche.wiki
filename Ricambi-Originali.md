@@ -58,4 +58,9 @@ Piatto PEI completo
 Sensore Filamento
 </a><br>
 
+<a href="https://it.aliexpress.com/item/32810074897.html?spm=a2g0o.store_pc_groupList.8148356.29.4c231f6b34BFns">
+<img src="https://ae01.alicdn.com/kf/H934d5138ff81486bba0b38c4f6f883dbu/Ugello-Flyingber-dimensioni-0-2-0-4-0-3-0-5-0-8-per-stampante-PLA.jpg" width="150">
+Ugelli
+</a><br>
+
 
