@@ -55,6 +55,7 @@ Piatto PEI completo
 
 <a href="https://it.aliexpress.com/item/1005001288829194.html?spm=a2g0o.store_pc_groupList.8148356.19.4c231f6bJLXWYw">
 <img src="https://ae01.alicdn.com/kf/Ha6bce1823403446fb8b017a77e0d2cafW/Flyingbear-3D-parti-della-stampante-modulo-di-rilevamento-di-materiale-filamento-eccentricit-sensore-per-Ghost5.jpg" width="150">
+Sensore Filamento
 </a><br>
 
 
