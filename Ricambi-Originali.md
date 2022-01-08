@@ -103,4 +103,7 @@ Motore (scelta singola)
 Motori (tutti)
 </a><br>
 
-
+<a href="https://it.aliexpress.com/item/4001315267472.html?spm=a2g0o.store_pc_groupList.8148356.21.4c231f6bsF1PYI">
+<img src="https://ae01.alicdn.com/kf/H530ce5b747e94a3eac7e0c6aeab13e21H/3D-Stampante-Trasparente-Bmg-Estrusore-BMG-Estrusore-Clone-Dual-Drive-Estrusore-per-ghost4s-5-supporto-di.jpg" width="150">
+Estrusore
+</a><br>
