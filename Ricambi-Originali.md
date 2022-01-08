@@ -50,6 +50,6 @@ Piatto originale completo
 
 <a href="https://it.aliexpress.com/item/1005003308536931.html?spm=a2g0o.store_pc_groupList.8148356.11.4c231f6b7PpkmW">
 <a href="https://it.aliexpress.com/item/1005003302529608.html?spm=a2g0o.store_pc_groupList.8148356.13.4c231f6bRnqpMy">
-<img src="https://ae01.alicdn.com/kf/H736e60eb74504509a3d3196415ef6294v/Orso-volante-260W-piastra-riscaldante-in-Gel-di-silice-stampante-3D-Hotbed-PEI-Build-Plate-Base.jpg">
+<img src="https://ae01.alicdn.com/kf/H736e60eb74504509a3d3196415ef6294v/Orso-volante-260W-piastra-riscaldante-in-Gel-di-silice-stampante-3D-Hotbed-PEI-Build-Plate-Base.jpg" width="150">
 Piatto PEI completo
 </a><br>
