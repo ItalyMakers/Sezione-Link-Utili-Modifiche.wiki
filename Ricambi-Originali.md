@@ -88,3 +88,19 @@ Hot End (con calza e gola, senza dissipatore)
 Hot End (completo di calz, gola, dissipatore e connettore pneumatico)
 </a><br>
 
+<a href="https://it.aliexpress.com/item/1005002587508082.html?spm=a2g0o.store_pc_groupList.8148356.31.4c231f6b6oXT7e">
+<img src="https://ae01.alicdn.com/kf/H4f484a35ee724287955d1305f60f3aa7S/Cavo-testa-di-stampa-orso-volante-cavo-di-collegamento-a-14-Pin-per-GHOST-5.jpg" width="150">
+Cavo testa 
+</a><br>
+
+<a href="https://it.aliexpress.com/item/1005001767537354.html?spm=a2g0o.store_pc_groupList.8148356.27.4c231f6b2FzJtg">
+<img src="https://ae01.alicdn.com/kf/H9183d425f6dc4911a62e009ef179d2684/Motore-passo-passo-42-motore-r-42BYGH-40MM-1-7A-17HS4401-motore-per-stampante-3D-CNC.jpg" width="150">
+Motore (scelta singola)
+</a><br>
+
+<a href="https://it.aliexpress.com/item/1005001289502455.html?spm=a2g0o.store_pc_groupList.8148356.45.4c231f6bsNz9jq">
+<img src="https://ae01.alicdn.com/kf/H12b62a934dd344f38a3a2082c58c6703C/Motore-passo-passo-42-motore-r-42BYGH-40-MILLIMETRI-1-7A-17HS4401-motore-per-3D-Stampante.jpg" width="150">
+Motori (tutti)
+</a><br>
+
+
