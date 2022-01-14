@@ -107,3 +107,8 @@ Motori (tutti)
 <img src="https://ae01.alicdn.com/kf/H530ce5b747e94a3eac7e0c6aeab13e21H/3D-Stampante-Trasparente-Bmg-Estrusore-BMG-Estrusore-Clone-Dual-Drive-Estrusore-per-ghost4s-5-supporto-di.jpg" width="150">
 Estrusore
 </a><br>
+
+<a href="https://it.aliexpress.com/item/1005001671384356.html?spm=a2g0o.store_pc_groupList.8148356.50.4c231f6bpHw3TK">
+<img src="https://ae01.alicdn.com/kf/H5050654429104c519c6f6d8b56525261M/Scheda-adattatore-PCB-testina-di-stampa-parti-orso-volante-per-Ghost-5.jpg" width="150">
+Scheda elettronica testa
+</a><br>
